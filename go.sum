@@ -46,8 +46,8 @@ github.com/prometheus/common v0.70.0 h1:bcpru3tWPVnxGnETLgOV5jbp/JRXgYEyv65CuBLA
 github.com/prometheus/common v0.70.0/go.mod h1:S/SFasQmgGiYH6C81LKCtYa8QACgthGg5zxL2udV7SY=
 github.com/prometheus/procfs v0.21.1 h1:GljZCt+zSTS+NZq88cyQ1LjZ+RCHp3uVuabBWA5+OJI=
 github.com/prometheus/procfs v0.21.1/go.mod h1:aB55Cww9pdSJVHk0hUf0inxWyyjPogFIjmHKYgMKmtY=
-github.com/rancher/wrangler/v3 v3.7.3-rc.1 h1:hr9BrFhp8J3JsGyPz1zywuwwfVU1dOhwmZF9SAnVVi0=
-github.com/rancher/wrangler/v3 v3.7.3-rc.1/go.mod h1:UIeiG+KT+hzoZUihX7KatIECoVu1o1qYf2ZBY/ikKYI=
+github.com/rancher/wrangler/v3 v3.7.3 h1:KgR+XmdCF1FF9J2Uaus3jSqu3cT2e9keZZ16fUvtpTw=
+github.com/rancher/wrangler/v3 v3.7.3/go.mod h1:UIeiG+KT+hzoZUihX7KatIECoVu1o1qYf2ZBY/ikKYI=
 github.com/sirupsen/logrus v1.10.0 h1:T8MxJJXVZkfcC5zSRMRAg2F8+lxjmUCGGWPzFxO+Msc=
 github.com/sirupsen/logrus v1.10.0/go.mod h1:FXZFonkDAnFozmO+5hGAFvB0Yg9/j2SIhA/QuIkP180=
 github.com/spf13/pflag v1.0.10 h1:4EBh2KAYBwaONj6b2Ye1GiHfwjqyROoF4RwYO+vPwFk=
