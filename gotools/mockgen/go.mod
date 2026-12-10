@@ -1,6 +1,6 @@
 module github.com/rancher/apiserver/gotools/mockgen
 
-go 1.27.4
+go 1.27.5
 
 tool go.uber.org/mock/mockgen
 
